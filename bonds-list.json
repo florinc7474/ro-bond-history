@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T03:19:47Z",
+  "fetchedAt": "2026-12-03T05:25:41Z",
   "source": "BVB",
   "bondCount": 264,
   "bonds": [
@@ -5379,10 +5379,10 @@
       "type": "corporate",
       "market": "ordb",
       "category": "Corporative",
-      "status": "active",
+      "status": "suspended",
       "tradingModel": "Tranzactionare continua",
       "typeOriginal": "Obligatiuni corporative",
-      "statusOriginal": "Tranzactionabila",
+      "statusOriginal": "Suspendata",
       "marketOriginal": "ORDB"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T14:14:31Z",
+  "lastUpdated": "2026-12-03T05:25:45Z",
   "tradingDates": {
     "count": 213,
     "first": "2026-01-30",
@@ -2703,6 +2703,6 @@
   },
   "bondList": {
     "bondCount": 264,
-    "fetchedAt": "2026-12-02T03:19:47Z"
+    "fetchedAt": "2026-12-03T05:25:41Z"
   }
 }

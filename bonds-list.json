@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T05:25:41Z",
+  "fetchedAt": "2026-12-03T08:01:11Z",
   "source": "BVB",
   "bondCount": 264,
   "bonds": [
@@ -1584,10 +1584,10 @@
       "type": "government",
       "market": "eregt",
       "category": "Titluri de stat",
-      "status": "active",
+      "status": "suspended",
       "tradingModel": "Tranzactionare continua",
       "typeOriginal": "Titluri de stat",
-      "statusOriginal": "Tranzactionabila",
+      "statusOriginal": "Suspendata",
       "marketOriginal": "EREGT"
     },
     {

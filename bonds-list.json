@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-04T15:13:15Z",
+  "fetchedAt": "2026-12-07T17:24:44Z",
   "source": "BVB",
-  "bondCount": 263,
+  "bondCount": 261,
   "bonds": [
     {
       "symbol": "ABG29E",
@@ -945,29 +945,6 @@
       "typeOriginal": "Obligatiuni corporative",
       "statusOriginal": "Tranzactionabila",
       "marketOriginal": "EORDB"
-    },
-    {
-      "symbol": "IMPI26E",
-      "name": "IMPETUM 2026",
-      "isin": "ROAAEMLEGPR9",
-      "issuer": "Impetum Investments",
-      "fiscalCode": "35352514",
-      "issuedCount": 3008,
-      "faceValue": 1000.0,
-      "issueValue": 3008000.0,
-      "issueDate": "2023-12-04",
-      "listingDate": "2025-10-15",
-      "maturityDate": "2026-12-04",
-      "couponCount": 13,
-      "isConvertible": null,
-      "type": "corporate",
-      "market": "exrb",
-      "category": "Bonds-SMT",
-      "status": "suspended",
-      "tradingModel": "Tranzactionare continua",
-      "typeOriginal": "Obligatiuni corporative",
-      "statusOriginal": "Suspendata",
-      "marketOriginal": "EXRB"
     },
     {
       "symbol": "IMPI27E",
@@ -5384,29 +5361,6 @@
       "typeOriginal": "Titluri de stat",
       "statusOriginal": "Tranzactionabila",
       "marketOriginal": "EREGT"
-    },
-    {
-      "symbol": "RBRO27C",
-      "name": "RAIFFEISEN BANK -2027C",
-      "isin": "XS2556373046",
-      "issuer": "RAIFFEISEN BANK S.A.",
-      "fiscalCode": "361820",
-      "issuedCount": 930,
-      "faceValue": 525000.0,
-      "issueValue": 488250000.0,
-      "issueDate": "2022-12-07",
-      "listingDate": "2023-02-28",
-      "maturityDate": "2027-12-07",
-      "couponCount": 5,
-      "isConvertible": null,
-      "type": "corporate",
-      "market": "ordb",
-      "category": "Corporative",
-      "status": "suspended",
-      "tradingModel": "Tranzactionare continua",
-      "typeOriginal": "Obligatiuni corporative",
-      "statusOriginal": "Suspendata",
-      "marketOriginal": "ORDB"
     },
     {
       "symbol": "RBRO28",

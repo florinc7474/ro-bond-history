@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T23:49:28Z",
+  "fetchedAt": "2026-12-14T23:07:59Z",
   "source": "BVB",
   "bondCount": 267,
   "bonds": [
@@ -526,10 +526,10 @@
       "type": "municipal",
       "market": "ordb",
       "category": "Municipale",
-      "status": "suspended",
+      "status": "active",
       "tradingModel": "Tranzactionare continua",
       "typeOriginal": "Obligatiuni municipale",
-      "statusOriginal": "Suspendata",
+      "statusOriginal": "Tranzactionabila",
       "marketOriginal": "ORDB"
     },
     {
@@ -745,22 +745,22 @@
       "isin": "ROAVOUKMGE04",
       "issuer": "Municipiul Constanta",
       "fiscalCode": "4785631",
-      "issuedCount": null,
-      "faceValue": null,
-      "issueValue": null,
-      "issueDate": null,
-      "listingDate": null,
-      "maturityDate": null,
-      "couponCount": null,
+      "issuedCount": 1100000,
+      "faceValue": 100.0,
+      "issueValue": 110000000.0,
+      "issueDate": "2026-11-16",
+      "listingDate": "2026-12-15",
+      "maturityDate": "2036-11-16",
+      "couponCount": 20,
       "isConvertible": null,
       "type": "municipal",
-      "market": "epofb",
-      "category": "-",
+      "market": "eordb",
+      "category": "Municipale",
       "status": "unknown",
       "tradingModel": "Tranzactionare continua",
       "typeOriginal": "Obligatiuni municipale",
       "statusOriginal": "",
-      "marketOriginal": "EPOFB"
+      "marketOriginal": "EORDB"
     },
     {
       "symbol": "DPAN30E",
@@ -6138,10 +6138,10 @@
       "type": "municipal",
       "market": "ordb",
       "category": "Municipale",
-      "status": "suspended",
+      "status": "active",
       "tradingModel": "Tranzactionare continua",
       "typeOriginal": "Obligatiuni municipale",
-      "statusOriginal": "Suspendata",
+      "statusOriginal": "Tranzactionabila",
       "marketOriginal": "ORDB"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T21:54:25Z",
+  "lastUpdated": "2026-12-14T23:08:06Z",
   "tradingDates": {
     "count": 219,
     "first": "2026-01-30",
@@ -227,8 +227,8 @@
     ]
   },
   "bondDetails": {
-    "count": 275,
-    "withCoupons": 270,
+    "count": 276,
+    "withCoupons": 271,
     "bonds": [
       {
         "symbol": "ABG29E",
@@ -571,6 +571,15 @@
         "currency": "EUR",
         "couponRate": null,
         "maturityDate": "2033-12-21"
+      },
+      {
+        "symbol": "CT36E",
+        "lastUpdated": null,
+        "couponCount": 20,
+        "hasCoupons": true,
+        "currency": "EUR",
+        "couponRate": null,
+        "maturityDate": "2036-11-16"
       },
       {
         "symbol": "DPAN30E",
@@ -2709,6 +2718,6 @@
   },
   "bondList": {
     "bondCount": 267,
-    "fetchedAt": "2026-12-11T23:49:28Z"
+    "fetchedAt": "2026-12-14T23:07:59Z"
   }
 }

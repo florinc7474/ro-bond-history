@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-16T02:31:35Z",
+  "fetchedAt": "2026-12-16T16:13:10Z",
   "source": "BVB",
-  "bondCount": 268,
+  "bondCount": 267,
   "bonds": [
     {
       "symbol": "ABG29E",
@@ -1543,29 +1543,6 @@
       "typeOriginal": "Titluri de stat",
       "statusOriginal": "Suspendata",
       "marketOriginal": "REGT"
-    },
-    {
-      "symbol": "R2612AE",
-      "name": "MINISTERUL FINANTELOR",
-      "isin": "ROUFKA4GGAZ1",
-      "issuer": "MINISTERUL  FINANTELOR",
-      "fiscalCode": "8609468",
-      "issuedCount": 421163,
-      "faceValue": 100.0,
-      "issueValue": 42116300.0,
-      "issueDate": "2021-12-15",
-      "listingDate": "2021-12-16",
-      "maturityDate": "2026-12-15",
-      "couponCount": 5,
-      "isConvertible": null,
-      "type": "government",
-      "market": "eregt",
-      "category": "Titluri de stat",
-      "status": "suspended",
-      "tradingModel": "Tranzactionare continua",
-      "typeOriginal": "Titluri de stat",
-      "statusOriginal": "Suspendata",
-      "marketOriginal": "EREGT"
     },
     {
       "symbol": "R2612BE",
@@ -6138,10 +6115,10 @@
       "type": "corporate",
       "market": "eordb",
       "category": "Corporative",
-      "status": "active",
+      "status": "suspended",
       "tradingModel": "Tranzactionare continua",
       "typeOriginal": "Obligatiuni corporative",
-      "statusOriginal": "Tranzactionabila",
+      "statusOriginal": "Suspendata",
       "marketOriginal": "EORDB"
     },
     {

@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-15T02:26:54Z",
+  "fetchedAt": "2026-12-16T01:26:47Z",
   "source": "BVB",
-  "bondCount": 267,
+  "bondCount": 268,
   "bonds": [
     {
       "symbol": "ABG29E",
@@ -756,10 +756,10 @@
       "type": "municipal",
       "market": "eordb",
       "category": "Municipale",
-      "status": "unknown",
+      "status": "active",
       "tradingModel": "Tranzactionare continua",
       "typeOriginal": "Obligatiuni municipale",
-      "statusOriginal": "",
+      "statusOriginal": "Tranzactionabila",
       "marketOriginal": "EORDB"
     },
     {
@@ -6074,6 +6074,29 @@
       "typeOriginal": "Obligatiuni corporative",
       "statusOriginal": "Tranzactionabila",
       "marketOriginal": "ORDB"
+    },
+    {
+      "symbol": "UCB31A",
+      "name": "Obligatiuni Unicredit Bank 2031",
+      "isin": "ROATKRO5EI35",
+      "issuer": "UNICREDIT BANK S.A.",
+      "fiscalCode": "361536",
+      "issuedCount": null,
+      "faceValue": null,
+      "issueValue": null,
+      "issueDate": null,
+      "listingDate": null,
+      "maturityDate": null,
+      "couponCount": null,
+      "isConvertible": null,
+      "type": "corporate",
+      "market": "pofb",
+      "category": "-",
+      "status": "unknown",
+      "tradingModel": "Tranzactionare continua",
+      "typeOriginal": "Obligatiuni corporative",
+      "statusOriginal": "",
+      "marketOriginal": "POFB"
     },
     {
       "symbol": "VGP",

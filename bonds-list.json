@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-16T17:28:25Z",
+  "fetchedAt": "2026-12-17T11:50:37Z",
   "source": "BVB",
-  "bondCount": 267,
+  "bondCount": 266,
   "bonds": [
     {
       "symbol": "ABG29E",
@@ -301,29 +301,6 @@
       "typeOriginal": "Titluri de stat",
       "statusOriginal": "Tranzactionabila",
       "marketOriginal": "REGT"
-    },
-    {
-      "symbol": "BCR26",
-      "name": "BANCA COMERCIALA ROMANA - OB. 2026",
-      "isin": "ROEAZVK5DFP8",
-      "issuer": "BANCA COMERCIALA ROMANA",
-      "fiscalCode": "361757",
-      "issuedCount": 1200,
-      "faceValue": 500000.0,
-      "issueValue": 600000000.0,
-      "issueDate": "2019-12-16",
-      "listingDate": "2019-12-19",
-      "maturityDate": "2026-12-16",
-      "couponCount": 7,
-      "isConvertible": null,
-      "type": "corporate",
-      "market": "ordb",
-      "category": "Corporative",
-      "status": "suspended",
-      "tradingModel": "Tranzactionare continua",
-      "typeOriginal": "Obligatiuni corporative",
-      "statusOriginal": "Suspendata",
-      "marketOriginal": "ORDB"
     },
     {
       "symbol": "BCR28",
@@ -733,10 +710,10 @@
       "type": "municipal",
       "market": "eordb",
       "category": "Municipale",
-      "status": "active",
+      "status": "suspended",
       "tradingModel": "Tranzactionare continua",
       "typeOriginal": "Obligatiuni municipale",
-      "statusOriginal": "Tranzactionabila",
+      "statusOriginal": "Suspendata",
       "marketOriginal": "EORDB"
     },
     {

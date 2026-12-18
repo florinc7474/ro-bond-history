@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T13:38:24Z",
+  "fetchedAt": "2026-12-18T11:31:02Z",
   "source": "BVB",
   "bondCount": 266,
   "bonds": [
@@ -710,10 +710,10 @@
       "type": "municipal",
       "market": "eordb",
       "category": "Municipale",
-      "status": "suspended",
+      "status": "active",
       "tradingModel": "Tranzactionare continua",
       "typeOriginal": "Obligatiuni municipale",
-      "statusOriginal": "Suspendata",
+      "statusOriginal": "Tranzactionabila",
       "marketOriginal": "EORDB"
     },
     {
@@ -6092,10 +6092,10 @@
       "type": "corporate",
       "market": "eordb",
       "category": "Corporative",
-      "status": "suspended",
+      "status": "active",
       "tradingModel": "Tranzactionare continua",
       "typeOriginal": "Obligatiuni corporative",
-      "statusOriginal": "Suspendata",
+      "statusOriginal": "Tranzactionabila",
       "marketOriginal": "EORDB"
     },
     {

@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-18T13:11:20Z",
+  "fetchedAt": "2026-12-21T13:24:56Z",
   "source": "BVB",
-  "bondCount": 266,
+  "bondCount": 265,
   "bonds": [
     {
       "symbol": "ABG29E",
@@ -1497,29 +1497,6 @@
       "typeOriginal": "Obligatiuni municipale",
       "statusOriginal": "Tranzactionabila",
       "marketOriginal": "ORDB"
-    },
-    {
-      "symbol": "R2612A",
-      "name": "MINISTERUL FINANTELOR",
-      "isin": "ROS2QW8ADYI0",
-      "issuer": "MINISTERUL  FINANTELOR",
-      "fiscalCode": "8609468",
-      "issuedCount": 5631088,
-      "faceValue": 100.0,
-      "issueValue": 563108800.0,
-      "issueDate": "2023-12-20",
-      "listingDate": "2023-12-21",
-      "maturityDate": "2026-12-20",
-      "couponCount": 3,
-      "isConvertible": null,
-      "type": "government",
-      "market": "regt",
-      "category": "Titluri de stat",
-      "status": "suspended",
-      "tradingModel": "Tranzactionare continua",
-      "typeOriginal": "Titluri de stat",
-      "statusOriginal": "Suspendata",
-      "marketOriginal": "REGT"
     },
     {
       "symbol": "R2612BE",

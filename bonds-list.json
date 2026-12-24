@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T14:12:09Z",
+  "fetchedAt": "2026-12-24T12:42:43Z",
   "source": "BVB",
   "bondCount": 265,
   "bonds": [
@@ -1200,6 +1200,29 @@
       "marketOriginal": "XRBC"
     },
     {
+      "symbol": "NRF31E",
+      "name": "Obligatiuni NOROFERT 2031 EUR",
+      "isin": "ROY3C47W6ER3",
+      "issuer": "NOROFERT",
+      "fiscalCode": "12972762",
+      "issuedCount": null,
+      "faceValue": null,
+      "issueValue": null,
+      "issueDate": null,
+      "listingDate": null,
+      "maturityDate": null,
+      "couponCount": null,
+      "isConvertible": null,
+      "type": "corporate",
+      "market": "unknown",
+      "category": "-",
+      "status": "unknown",
+      "tradingModel": "Tranzactionare continua",
+      "typeOriginal": "Obligatiuni corporative",
+      "statusOriginal": "",
+      "marketOriginal": "EPOFBC"
+    },
+    {
       "symbol": "NUSCO28",
       "name": "NUSCO IMOBILIARA",
       "isin": "ROT1VJBPO7E9",
@@ -1497,29 +1520,6 @@
       "typeOriginal": "Obligatiuni municipale",
       "statusOriginal": "Tranzactionabila",
       "marketOriginal": "ORDB"
-    },
-    {
-      "symbol": "R2612BE",
-      "name": "MINISTERUL FINANTELOR",
-      "isin": "ROPOCDN18MP3",
-      "issuer": "MINISTERUL  FINANTELOR",
-      "fiscalCode": "8609468",
-      "issuedCount": 844140,
-      "faceValue": 100.0,
-      "issueValue": 84414000.0,
-      "issueDate": "2024-12-23",
-      "listingDate": "2024-12-27",
-      "maturityDate": "2026-12-23",
-      "couponCount": 2,
-      "isConvertible": null,
-      "type": "government",
-      "market": "eregt",
-      "category": "Titluri de stat",
-      "status": "suspended",
-      "tradingModel": "Tranzactionare continua",
-      "typeOriginal": "Titluri de stat",
-      "statusOriginal": "Suspendata",
-      "marketOriginal": "EREGT"
     },
     {
       "symbol": "R2702AE",

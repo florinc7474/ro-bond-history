@@ -1,0 +1,41 @@
+{
+  "symbol": "R2812B",
+  "fetchedAt": "2026-12-28T14:42:39Z",
+  "source": "BVB",
+  "details": {
+    "faceValue": 100.0,
+    "currency": "RON",
+    "couponRate": 7.75,
+    "interestType": "fixed",
+    "issueDate": "2026-12-28",
+    "maturityDate": "2028-12-28",
+    "couponFrequency": 1
+  },
+  "annualRate": 7.75,
+  "frequency": 1,
+  "couponCount": 2,
+  "payments": [
+    {
+      "paymentDate": "2027-12-28",
+      "previousDate": "2026-12-28",
+      "referenceDate": "2027-12-17",
+      "couponRate": 7.75,
+      "number": 1
+    },
+    {
+      "paymentDate": "2028-12-28",
+      "previousDate": "2027-12-28",
+      "referenceDate": "2028-12-15",
+      "couponRate": 7.75,
+      "number": 2
+    }
+  ],
+  "principalRepayments": [
+    {
+      "date": "2028-12-15",
+      "number": 1,
+      "principal": 100.0,
+      "repaymentAmount": 100.0
+    }
+  ]
+}

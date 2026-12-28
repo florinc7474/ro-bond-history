@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T13:50:28Z",
+  "lastUpdated": "2026-12-28T14:43:08Z",
   "tradingDates": {
     "count": 228,
     "first": "2026-01-30",
@@ -236,8 +236,8 @@
     ]
   },
   "bondDetails": {
-    "count": 276,
-    "withCoupons": 271,
+    "count": 283,
+    "withCoupons": 278,
     "bonds": [
       {
         "symbol": "ABG29E",
@@ -1500,6 +1500,15 @@
         "maturityDate": "2028-11-18"
       },
       {
+        "symbol": "R2812A",
+        "lastUpdated": null,
+        "couponCount": 2,
+        "hasCoupons": true,
+        "currency": "RON",
+        "couponRate": 6.75,
+        "maturityDate": "2028-12-28"
+      },
+      {
         "symbol": "R2812AE",
         "lastUpdated": null,
         "couponCount": 5,
@@ -1507,6 +1516,15 @@
         "currency": "EUR",
         "couponRate": 5.5,
         "maturityDate": "2028-12-20"
+      },
+      {
+        "symbol": "R2812B",
+        "lastUpdated": null,
+        "couponCount": 2,
+        "hasCoupons": true,
+        "currency": "RON",
+        "couponRate": 7.75,
+        "maturityDate": "2028-12-28"
       },
       {
         "symbol": "R2812CE",
@@ -1779,6 +1797,24 @@
         "maturityDate": "2029-12-23"
       },
       {
+        "symbol": "R2912AE",
+        "lastUpdated": null,
+        "couponCount": 3,
+        "hasCoupons": true,
+        "currency": "EUR",
+        "couponRate": 4.6,
+        "maturityDate": "2029-12-28"
+      },
+      {
+        "symbol": "R2912BE",
+        "lastUpdated": null,
+        "couponCount": 3,
+        "hasCoupons": true,
+        "currency": "EUR",
+        "couponRate": 5.6,
+        "maturityDate": "2029-12-28"
+      },
+      {
         "symbol": "R2912C",
         "lastUpdated": null,
         "couponCount": 4,
@@ -1975,6 +2011,15 @@
         "currency": "EUR",
         "couponRate": 5.0,
         "maturityDate": "2030-11-19"
+      },
+      {
+        "symbol": "R3012A",
+        "lastUpdated": null,
+        "couponCount": 4,
+        "hasCoupons": true,
+        "currency": "RON",
+        "couponRate": 7.15,
+        "maturityDate": "2030-12-28"
       },
       {
         "symbol": "R3012AE",
@@ -2427,6 +2472,24 @@
         "maturityDate": "2036-11-18"
       },
       {
+        "symbol": "R3612A",
+        "lastUpdated": null,
+        "couponCount": 10,
+        "hasCoupons": true,
+        "currency": "RON",
+        "couponRate": 7.75,
+        "maturityDate": "2036-12-28"
+      },
+      {
+        "symbol": "R3612AE",
+        "lastUpdated": null,
+        "couponCount": 10,
+        "hasCoupons": true,
+        "currency": "EUR",
+        "couponRate": 6.7,
+        "maturityDate": "2036-12-28"
+      },
+      {
         "symbol": "RBRO27",
         "lastUpdated": null,
         "couponCount": 5,
@@ -2726,7 +2789,7 @@
     ]
   },
   "bondList": {
-    "bondCount": 265,
-    "fetchedAt": "2026-12-25T14:10:43Z"
+    "bondCount": 264,
+    "fetchedAt": "2026-12-28T14:42:28Z"
   }
 }

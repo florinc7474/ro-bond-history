@@ -1,17 +1,9 @@
 {
-  "timestamp": "2026-12-28T14:42:29Z",
-  "requested": 7,
-  "success": 7,
+  "timestamp": "2026-12-28T17:06:12Z",
+  "requested": 0,
+  "success": 0,
   "failed": 0,
   "warnings": [],
   "failed_symbols": [],
-  "successful_symbols": [
-    "R2812A",
-    "R2812B",
-    "R2912AE",
-    "R2912BE",
-    "R3012A",
-    "R3612A",
-    "R3612AE"
-  ]
+  "successful_symbols": []
 }

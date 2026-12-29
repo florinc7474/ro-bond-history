@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T17:06:10Z",
+  "fetchedAt": "2026-12-29T13:50:02Z",
   "source": "BVB",
   "bondCount": 264,
   "bonds": [
@@ -2895,10 +2895,10 @@
       "type": "government",
       "market": "regt",
       "category": "Titluri de stat",
-      "status": "unknown",
+      "status": "active",
       "tradingModel": "Tranzactionare continua",
       "typeOriginal": "Titluri de stat",
-      "statusOriginal": "",
+      "statusOriginal": "Tranzactionabila",
       "marketOriginal": "REGT"
     },
     {
@@ -2941,10 +2941,10 @@
       "type": "government",
       "market": "regt",
       "category": "Titluri de stat",
-      "status": "unknown",
+      "status": "active",
       "tradingModel": "Tranzactionare continua",
       "typeOriginal": "Titluri de stat",
-      "statusOriginal": "",
+      "statusOriginal": "Tranzactionabila",
       "marketOriginal": "REGT"
     },
     {
@@ -3654,10 +3654,10 @@
       "type": "government",
       "market": "eregt",
       "category": "Titluri de stat",
-      "status": "unknown",
+      "status": "active",
       "tradingModel": "Tranzactionare continua",
       "typeOriginal": "Titluri de stat",
-      "statusOriginal": "",
+      "statusOriginal": "Tranzactionabila",
       "marketOriginal": "EREGT"
     },
     {
@@ -3677,10 +3677,10 @@
       "type": "government",
       "market": "eregt",
       "category": "Titluri de stat",
-      "status": "unknown",
+      "status": "active",
       "tradingModel": "Tranzactionare continua",
       "typeOriginal": "Titluri de stat",
-      "statusOriginal": "",
+      "statusOriginal": "Tranzactionabila",
       "marketOriginal": "EREGT"
     },
     {
@@ -4206,10 +4206,10 @@
       "type": "government",
       "market": "regt",
       "category": "Titluri de stat",
-      "status": "unknown",
+      "status": "active",
       "tradingModel": "Tranzactionare continua",
       "typeOriginal": "Titluri de stat",
-      "statusOriginal": "",
+      "statusOriginal": "Tranzactionabila",
       "marketOriginal": "REGT"
     },
     {
@@ -5379,10 +5379,10 @@
       "type": "government",
       "market": "regt",
       "category": "Titluri de stat",
-      "status": "unknown",
+      "status": "active",
       "tradingModel": "Tranzactionare continua",
       "typeOriginal": "Titluri de stat",
-      "statusOriginal": "",
+      "statusOriginal": "Tranzactionabila",
       "marketOriginal": "REGT"
     },
     {
@@ -5402,10 +5402,10 @@
       "type": "government",
       "market": "eregt",
       "category": "Titluri de stat",
-      "status": "unknown",
+      "status": "active",
       "tradingModel": "Tranzactionare continua",
       "typeOriginal": "Titluri de stat",
-      "statusOriginal": "",
+      "statusOriginal": "Tranzactionabila",
       "marketOriginal": "EREGT"
     },
     {
@@ -5862,10 +5862,10 @@
       "type": "corporate",
       "market": "eordb",
       "category": "Corporative",
-      "status": "suspended",
+      "status": "active",
       "tradingModel": "Tranzactionare continua",
       "typeOriginal": "Obligatiuni corporative",
-      "statusOriginal": "Suspendata",
+      "statusOriginal": "Tranzactionabila",
       "marketOriginal": "EORDB"
     },
     {
